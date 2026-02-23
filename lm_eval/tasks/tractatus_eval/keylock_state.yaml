@@ -1,0 +1,6 @@
+include: _default_yaml
+task: tractatus_keylock_state
+dataset_name: null
+dataset_kwargs:
+  data_files:
+    test: datasets/data/test/keylock_state_dependency.jsonl

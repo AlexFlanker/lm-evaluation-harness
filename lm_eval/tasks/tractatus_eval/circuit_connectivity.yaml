@@ -1,0 +1,6 @@
+include: _default_yaml
+task: tractatus_circuit_connectivity
+dataset_name: null
+dataset_kwargs:
+  data_files:
+    test: datasets/data/test/circuit_connectivity.jsonl

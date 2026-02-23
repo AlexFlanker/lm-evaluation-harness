@@ -1,0 +1,8 @@
+group: tractatus_eval
+task:
+  - tractatus_spatial_embodied
+  - tractatus_keylock_state
+  - tractatus_object_stacking
+  - tractatus_container_filling
+  - tractatus_collision_prediction
+  - tractatus_circuit_connectivity

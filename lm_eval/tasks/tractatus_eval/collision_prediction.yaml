@@ -1,0 +1,6 @@
+include: _default_yaml
+task: tractatus_collision_prediction
+dataset_name: null
+dataset_kwargs:
+  data_files:
+    test: datasets/data/test/collision_prediction.jsonl
